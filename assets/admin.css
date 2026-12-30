@@ -1,0 +1,224 @@
+.skyaih-screen #wpcontent { padding-left: 0; }
+.skyaih-screen #wpbody-content { padding-bottom: 0; }
+.skyaih-screen #wpfooter { display: none; }
+.skyaih-app { display: flex; min-height: calc(100vh - 32px); background: #f8f8f7; color: #1d2327; }
+.skyaih-app * { box-sizing: border-box; }
+
+.skyaih-side { flex: none; width: 190px; display: flex; flex-direction: column; padding: 8px 0; background: #1d2327; }
+.skyaih-brand { display: flex; align-items: center; gap: 8px; padding: 12px 14px 18px; margin-bottom: 6px; border-bottom: 1px solid rgba(255,255,255,.08); color: #fff; font-weight: 700; font-size: 12.5px; }
+.skyaih-logo { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; background: linear-gradient(135deg, #18181b, #3f3f46); }
+.skyaih-logo .dashicons { font-size: 14px; width: 14px; height: 14px; }
+.skyaih-nav { display: flex; align-items: center; gap: 10px; padding: 10px 16px; color: rgba(255,255,255,.65); text-decoration: none; font-weight: 500; }
+.skyaih-nav:hover { color: #fff; background: rgba(255,255,255,.04); }
+.skyaih-nav:focus { color: #fff; box-shadow: inset 0 0 0 2px #18181b; }
+.skyaih-nav.is-active { color: #fff; background: rgba(24,24,27,.18); }
+.skyaih-nav .dashicons { font-size: 17px; width: 17px; height: 17px; }
+.skyaih-version { margin-top: auto; padding: 12px 16px; color: rgba(255,255,255,.45); font-size: 11px; }
+
+.skyaih-main { flex: 1; min-width: 0; padding: 28px 32px 40px; }
+.skyaih-main > form, .skyaih-main > .skyaih-card, .skyaih-main > .skyaih-actions, .skyaih-main > .skyaih-header, .skyaih-main > .skyaih-steps, .skyaih-main > .notice { max-width: 760px; }
+.skyaih-main > .skyaih-header:has(~ .skyaih-split), .skyaih-split { max-width: 1120px; }
+.skyaih-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
+.skyaih-header h1 { margin: 0; padding: 0; font-size: 22px; font-weight: 600; }
+.skyaih-header p { margin: 4px 0 0; color: #646970; }
+.skyaih-pill { padding: 5px 12px; border-radius: 999px; background: #ececea; color: #50575e; font-weight: 600; font-size: 12px; }
+.skyaih-pill::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 6px; border-radius: 50%; background: #8c8f94; }
+.skyaih-pill.is-live { background: rgba(0,163,42,.1); color: #046b1f; }
+.skyaih-pill.is-live::before { background: #00a32a; }
+.skyaih-app .wp-header-end { margin: 0; border: 0; }
+.skyaih-main > .notice { margin: 0 0 16px; }
+
+.skyaih-card { margin-bottom: 16px; padding: 22px 24px; background: #fff; border: 1px solid #efefec; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+.skyaih-card h2 { margin: 0 0 14px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.skyaih-card h2 + .skyaih-muted { margin: -8px 0 14px; }
+.skyaih-muted { color: #646970; margin: 6px 0 0; }
+.skyaih-field { margin-top: 14px; min-width: 0; }
+.skyaih-field > label { display: block; margin-bottom: 5px; font-weight: 600; }
+.skyaih-app .skyaih-field input:not([type=checkbox]):not([type=color]), .skyaih-app .skyaih-field textarea, .skyaih-app .skyaih-field select, .skyaih-app .skyaih-inline input[type=text] { width: 100%; max-width: 100%; min-height: 38px; padding: 6px 12px; border-radius: 8px; }
+.skyaih-app .skyaih-field input[type=color] { width: 64px; height: 38px; padding: 3px; border: 1px solid #8c8f94; border-radius: 8px; background: #fff; cursor: pointer; }
+.skyaih-row { display: flex; gap: 24px; flex-wrap: wrap; }
+.skyaih-checks label { display: inline-block; margin: 0 18px 6px 0; }
+.skyaih-checks br { display: none; }
+
+.skyaih-toggle { display: flex; align-items: center; gap: 12px; margin-top: 10px; font-weight: 600; }
+.skyaih-app .skyaih-toggle input[type=checkbox] { appearance: none; -webkit-appearance: none; flex: none; position: relative; width: 38px; min-width: 38px; height: 20px; margin: 0; border: 0; border-radius: 999px; background: #8c8f94; box-shadow: none; cursor: pointer; }
+.skyaih-app .skyaih-toggle input[type=checkbox]::before { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; margin: 0; border-radius: 50%; background: #fff; transition: transform .15s; }
+.skyaih-app .skyaih-toggle input[type=checkbox]:checked { background: #00a32a; }
+.skyaih-app .skyaih-toggle input[type=checkbox]:checked::before { transform: translateX(18px); }
+.skyaih-app .skyaih-toggle input[type=checkbox]:focus-visible { outline: 2px solid #18181b; outline-offset: 2px; }
+
+.skyaih-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+.skyaih-actions .submit, .skyaih-card .submit { margin: 0; padding: 0; }
+.skyaih-app .button { min-height: 36px; padding: 2px 18px; border-radius: 9px; font-weight: 600; }
+.skyaih-app .button-primary { background: #18181b; border-color: #18181b; }
+.skyaih-app .button-primary:hover, .skyaih-app .button-primary:focus { background: #000000; border-color: #000000; }
+.skyaih-problem { padding: 10px 12px; border-radius: 8px; background: rgba(179,45,46,.1); }
+
+.skyaih-swatches { display: flex; flex-wrap: wrap; gap: 8px; }
+.skyaih-swatch { display: flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border: 1px solid #dcdcde; border-radius: 999px; background: #fff; cursor: pointer; }
+.skyaih-swatch:hover, .skyaih-swatch:focus-visible { border-color: #18181b; }
+.skyaih-swatch i { width: 22px; height: 22px; border-radius: 50%; }
+
+.skyaih-split { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 24px; align-items: start; }
+.skyaih-preview { position: sticky; top: 48px; }
+.skyaih-preview > h2 { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+
+.skyaih-steps { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; padding: 0; list-style: none; }
+.skyaih-steps li { display: flex; align-items: center; gap: 8px; margin: 0; padding: 6px 14px 6px 6px; border-radius: 999px; background: #ececea; color: #50575e; font-weight: 600; }
+.skyaih-steps b { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #fff; }
+.skyaih-steps .is-current { background: rgba(24,24,27,.1); color: #000000; }
+.skyaih-steps .is-current b { background: #18181b; color: #fff; }
+.skyaih-steps .is-done b { background: #00a32a; color: #fff; }
+.skyaih-inline { display: flex; gap: 8px; align-items: center; }
+.skyaih-answer { margin-top: 14px; padding: 4px 14px; border-radius: 10px; background: #f6f7f7; }
+
+.skyaih-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-bottom: 16px; }
+.skyaih-tile { display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; background: #fff; border: 1px solid #efefec; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+.skyaih-tile span, .skyaih-tile small { color: #646970; }
+.skyaih-tile strong { font-size: 26px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.skyaih-chart { display: flex; align-items: flex-end; gap: 6px; height: 150px; }
+.skyaih-chart > div { flex: 1; min-width: 0; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; }
+.skyaih-chart b { font-size: 11px; font-weight: 600; }
+.skyaih-chart i { width: 100%; max-width: 28px; min-height: 2px; border-radius: 4px 4px 0 0; background: #18181b; }
+.skyaih-chart span { font-size: 10px; color: #646970; white-space: nowrap; }
+.skyaih-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; align-items: start; }
+.skyaih-list { margin: 0; }
+.skyaih-list li { display: flex; justify-content: space-between; gap: 12px; margin: 0; padding: 9px 0; border-top: 1px solid #efefec; }
+.skyaih-list li > :first-child { min-width: 0; overflow-wrap: anywhere; }
+.skyaih-list li > :last-child { flex: none; margin: 0; }
+.skyaih-question { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 12px 0; border-top: 1px solid #efefec; }
+.skyaih-question > div { flex: 1; min-width: 200px; display: flex; flex-direction: column; overflow-wrap: anywhere; }
+.skyaih-question .skyaih-muted { margin: 2px 0 0; }
+.skyaih-entry { border-top: 1px solid #efefec; padding: 10px 0; overflow-wrap: anywhere; }
+.skyaih-entry summary { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+.skyaih-entry summary strong { flex: 1; min-width: 0; font-weight: 500; }
+.skyaih-entry summary .skyaih-muted { margin: 0; font-size: 12px; }
+.skyaih-tag { flex: none; min-width: 74px; padding: 2px 8px; border-radius: 999px; background: #f0f0f1; color: #000000; font-size: 11px; font-weight: 600; text-align: center; }
+.skyaih-tag.is-none { background: rgba(217,119,6,.12); color: #92400e; }
+.skyaih-main > .skyaih-tiles, .skyaih-main > .skyaih-columns { max-width: 920px; }
+
+@media (max-width: 1180px) {
+	.skyaih-split { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
+	.skyaih-preview { position: static; max-width: 380px; }
+}
+@media (max-width: 782px) {
+	.skyaih-app { flex-direction: column; min-height: 0; }
+	.skyaih-side { width: 100%; flex-direction: row; overflow-x: auto; padding: 0; }
+	.skyaih-brand, .skyaih-version { display: none; }
+	.skyaih-nav { flex: none; padding: 12px 14px; }
+	.skyaih-main { padding: 18px 14px 32px; }
+}
+
+.skyaih-main > .skyaih-tiles ~ .skyaih-card { max-width: 920px; }
+/* Fourteen dates do not fit side by side on narrower screens: label the first, middle and last. */
+@media (max-width: 1100px) {
+	.skyaih-chart > div:not(:first-child):not(:nth-child(8)):not(:last-child) span { visibility: hidden; }
+	.skyaih-chart > div:first-child { align-items: flex-start; }
+	.skyaih-chart > div:last-child { align-items: flex-end; }
+}
+
+.skyaih-points { margin: 0 0 4px 18px; padding: 0; list-style: disc; } .skyaih-points li { display: list-item; margin: 0 0 4px; padding: 0; border: 0; }
+
+.skyaih-faqrow{display:grid;gap:6px;padding:12px 0;border-top:1px solid #e4e4e7}
+.skyaih-faqrow:first-of-type{border-top:0}
+.skyaih-faqrow input[type=text],.skyaih-faqrow textarea{width:100%}
+.skyaih-ai-opt{display:block;margin-top:12px;max-width:640px}
+
+/* Modern skin */
+.skyaih-app { --brand: #18181b; --brand-2: #3f3f46; --ink: #18181b; --sub: #71717a; --edge: #e4e4e7; background: #f7f7f8; color: var(--ink); font-size: 13.5px; }
+.skyaih-side { width: 224px; padding: 14px 12px; background: #fff; border-right: 1px solid var(--edge); }
+.skyaih-brand { gap: 10px; padding: 6px 8px 18px; border: 0; color: var(--ink); font-size: 14px; }
+.skyaih-logo { width: 32px; height: 32px; border-radius: 10px; background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #fff; box-shadow: 0 6px 14px rgba(24,24,27,.35); }
+.skyaih-logo .dashicons { font-size: 17px; width: 17px; height: 17px; }
+.skyaih-nav { margin-bottom: 2px; padding: 10px 12px; border-radius: 10px; color: #52525b; transition: background .12s, color .12s; }
+.skyaih-nav:hover { color: var(--ink); background: #f4f4f5; }
+.skyaih-nav:focus { color: var(--ink); box-shadow: inset 0 0 0 2px var(--brand); }
+.skyaih-nav.is-active, .skyaih-nav.is-active:hover { color: #18181b; background: #f0f0f1; font-weight: 600; }
+.skyaih-version { color: #a1a1aa; }
+.skyaih-main { padding: 32px 36px 56px; }
+.skyaih-header { margin-bottom: 24px; }
+.skyaih-header h1 { font-size: 26px; font-weight: 700; letter-spacing: -.02em; color: var(--ink); }
+.skyaih-header p { color: var(--sub); font-size: 14px; }
+.skyaih-pill { padding: 7px 14px; background: #fff; border: 1px solid var(--edge); }
+.skyaih-pill.is-live { background: #ecfdf3; border-color: #bbf0cf; }
+.skyaih-card, .skyaih-tile { border: 1px solid var(--edge); border-radius: 16px; box-shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px -18px rgba(15,23,42,.25); }
+.skyaih-card { padding: 24px 26px; }
+.skyaih-card h2 { margin-bottom: 16px; font-size: 15.5px; text-transform: none; letter-spacing: -.005em; color: var(--ink); }
+.skyaih-muted { color: var(--sub); }
+.skyaih-app .skyaih-field input:not([type=checkbox]):not([type=color]):not([type=radio]), .skyaih-app .skyaih-field textarea, .skyaih-app .skyaih-field select, .skyaih-app .skyaih-inline input, .skyaih-app .skyaih-faqrow input[type=text], .skyaih-app .skyaih-faqrow textarea { min-height: 42px; padding: 8px 13px; border: 1px solid #d4d4d8; border-radius: 10px; background-color: #fff; box-shadow: none; }
+.skyaih-app input:focus, .skyaih-app textarea:focus, .skyaih-app select:focus { border-color: var(--brand) !important; box-shadow: 0 0 0 3px rgba(24,24,27,.15) !important; outline: none; }
+.skyaih-field > label, .skyaih-field legend { display: block; margin-bottom: 7px; padding: 0; font-weight: 600; color: #27272a; }
+fieldset.skyaih-field { margin-left: 0; margin-right: 0; padding: 0; border: 0; }
+.skyaih-field { margin-top: 18px; }
+.skyaih-app .skyaih-field input[type=color] { width: 72px; height: 42px; border-color: #d4d4d8; border-radius: 10px; }
+.skyaih-app .skyaih-toggle input[type=checkbox]:checked { background: var(--brand); }
+.skyaih-app .button { min-height: 40px; border-radius: 10px; border-color: #d4d4d8; background: #fff; color: var(--ink); }
+.skyaih-app .button-primary, .skyaih-app .button-primary:hover, .skyaih-app .button-primary:focus { border: 0; background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #fff; box-shadow: 0 8px 18px -8px rgba(24,24,27,.7); }
+.skyaih-app .button-primary:hover { filter: brightness(1.07); }
+.skyaih-app a:not(.button):not(.skyaih-nav):not(.skyaih-by) { color: #18181b; }
+.skyaih-segments { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; background: #f4f4f5; border-radius: 12px; }
+.skyaih-segments label { position: relative; margin: 0; }
+.skyaih-app .skyaih-segments input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.skyaih-segments span { display: block; padding: 8px 16px; border-radius: 9px; color: #52525b; font-weight: 500; cursor: pointer; }
+.skyaih-segments input:checked + span { background: #fff; color: #18181b; font-weight: 600; box-shadow: 0 1px 4px rgba(15,23,42,.14); }
+.skyaih-segments input:focus-visible + span { outline: 2px solid var(--brand); }
+.skyaih-subtabs { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 16px; border-bottom: 1px solid var(--edge); }
+.skyaih-subtabs button { margin-bottom: -1px; padding: 10px 14px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--sub); font-weight: 600; cursor: pointer; }
+.skyaih-subtabs button[aria-selected=true] { border-bottom-color: var(--brand); color: #18181b; }
+.skyaih-warn { margin: 12px 0 0; padding: 9px 12px; border-radius: 10px; background: #fff7e6; color: #92400e; }
+.skyaih-split { grid-template-columns: minmax(0, 1fr) 390px; gap: 28px; }
+.skyaih-split .skyaih-actions { position: sticky; bottom: 0; z-index: 5; padding: 14px 0; background: linear-gradient(transparent, #f7f7f8 30%); }
+.skyaih-preview { padding: 18px; border: 1px dashed #d4d4d8; border-radius: 20px; background: radial-gradient(#d4d4d8 1px, transparent 1px) 0 0 / 14px 14px #f0f0f1; }
+.skyaih-preview > h2 { color: var(--sub); }
+.skyaih-swatch { border-color: var(--edge); }
+.skyaih-swatch:hover { border-color: var(--brand); }
+.skyaih-steps li { background: #fff; border: 1px solid var(--edge); }
+.skyaih-steps .is-current { background: #f0f0f1; border-color: #d4d4d8; color: #18181b; }
+.skyaih-steps .is-current b { background: var(--brand); }
+.skyaih-tile { position: relative; padding: 20px; }
+.skyaih-tile i { position: absolute; top: 18px; right: 18px; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 11px; background: #f0f0f1; color: var(--brand); font-size: 18px; }
+.skyaih-tile strong { font-size: 30px; letter-spacing: -.02em; }
+.skyaih-chart i { background: linear-gradient(var(--brand-2), var(--brand)); border-radius: 6px 6px 2px 2px; }
+.skyaih-list li, .skyaih-question, .skyaih-entry, .skyaih-faqrow { border-top-color: var(--edge); }
+.skyaih-tag { background: #f0f0f1; color: #18181b; }
+@media (max-width: 1180px) { .skyaih-split { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 782px) {
+	.skyaih-side { width: 100%; padding: 8px; border-right: 0; border-bottom: 1px solid #e4e4e7; }
+	.skyaih-main { padding: 20px 14px 40px; }
+}
+
+/* FAQ and lead lists: WordPress's own tables in the same skin. */
+body.post-type-skyaih_faq,body.post-type-skyaih_lead{background:#f7f7f8}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead) .wrap h1.wp-heading-inline{font-size:24px;font-weight:700;color:#18181b}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead) .wp-list-table{border:1px solid #e4e4e7;border-radius:14px;border-spacing:0;overflow:hidden;box-shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px rgba(15,23,42,.05)}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead) .wp-list-table :is(th,td){padding-top:14px;padding-bottom:14px}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead) .wp-list-table thead :is(th,td){background:#fafafa;border-bottom:1px solid #e4e4e7;font-weight:600}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead) .wp-list-table tfoot{display:none}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead) .wp-list-table tbody tr{background:#fff}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead) .wrap :is(.button,.page-title-action,select,input[type=search]){border-radius:8px}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead) .wrap :is(.button:not(.button-primary),.page-title-action){border-color:#d4d4d8;color:#18181b;background:#fff}
+
+/* The same sidebar and header on WordPress's own FAQ and lead screens. */
+.skyaih-listside{--brand:#18181b;--brand-2:#3f3f46;--sub:#71717a;--ink:#18181b;--edge:#e4e4e7;position:absolute;top:0;bottom:0;left:0;width:224px;display:flex;background:#fff;border-right:1px solid var(--edge);font-size:13.5px}
+.skyaih-listside *{box-sizing:border-box}
+.skyaih-listside .skyaih-side{border:0}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead):not(.block-editor-page) #wpcontent{position:relative;min-height:calc(100vh - 32px);padding-left:0}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead):not(.block-editor-page) #wpbody{margin-left:224px;padding:16px 16px 0 36px}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead):not(.block-editor-page) #wpfooter{display:none}
+.skyaih-intro{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 12px;clear:both}
+.skyaih-intro p{margin:0;color:#71717a;font-size:13.5px}
+@media (max-width:782px){
+	.skyaih-listside{position:static;width:100%;border-right:0;border-bottom:1px solid var(--edge)}
+	.skyaih-listside{display:block;min-height:0;padding-top:46px}
+	.skyaih-listside .skyaih-side{min-width:0;min-height:56px}
+	:is(.post-type-skyaih_faq,.post-type-skyaih_lead):not(.block-editor-page) #wpbody{margin-left:0;padding:8px 10px 0}
+}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead) .wrap .button-primary{border:0;border-radius:8px;background:linear-gradient(135deg,#18181b,#3f3f46);color:#fff}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead) #wpbody-content .wrap a:not(.button):not(.page-title-action):not(.submitdelete){color:#18181b}
+:is(.post-type-skyaih_faq,.post-type-skyaih_lead) #wpbody-content .wrap :is(input,select,textarea):focus{border-color:#18181b;box-shadow:0 0 0 1px #18181b}
+.skyaih-logo{flex:none;display:grid;place-items:center;background:#111113}
+.skyaih-logo img{width:22px;height:22px}
+.skyaih-version{display:flex;flex-direction:column;gap:4px}
+.skyaih-version a{color:#52525b;font-size:12px}
+.skyaih-by{display:block;margin-top:1px;color:#71717a;font-size:11.5px;font-weight:400;text-decoration:none}
+.skyaih-side .skyaih-by:hover,.skyaih-side .skyaih-by:focus{color:#18181b;text-decoration:underline}
